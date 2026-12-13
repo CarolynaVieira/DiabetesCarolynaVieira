@@ -1,5 +1,7 @@
 # Carolyna Vieira Sites
 
+> Para editar de um PC novo, veja [COMO-EDITAR.md](COMO-EDITAR.md).
+
 Monorepo de sites estaticos da Dra. Carolyna Vieira, preparado para publicacao na Hostinger via GitHub Actions e FTP.
 
 ## Estrutura
